@@ -1,0 +1,5 @@
+Tools yang digunakan
+Bahasa Pemograman PHP (LARAVEL Versi 10) dan MySQL
+Untuk Frontend Menggunakan BOOSTRAP
+
+database : db_persewaan_mobil.sql

@@ -9,3 +9,7 @@
 
 ## About Laravel
 ![Web Persewaan Mobil](https://github.com/user-attachments/assets/db91dc42-9a2c-42af-b862-367f0021cdb2)
+
+![Web Persewaan Mobil Page 2](https://github.com/user-attachments/assets/d69f0aae-884e-4e72-ae44-6a33462b5462)
+
+![Web Persewaan Mobil Page 3](https://github.com/user-attachments/assets/a32f77c7-bf37-4a99-907c-473b0f4337b1)
